@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>PhishGuard AI</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main>
+
+        <h1>PhishGuard AI Tool</h1>
+
+        <p class="subtitle">
+            Analyse an email for phishing indicators
+        </p>
+
+        <button
+            id="scan-gmail-button"
+            class="secondary-button">
+            Click to analyse open email
+        </button>
+
+        <div id="manual-section">
+
+            <label for="sender">
+                Sender
+            </label>
+
+            <input
+                id="sender"
+                type="text"
+                placeholder="security@example.com">
+
+            <label for="subject">
+                Subject
+            </label>
+
+            <input
+                id="subject"
+                type="text"
+                placeholder="Email subject">
+
+            <label for="body">
+                Email body
+            </label>
+
+            <textarea
+                id="body"
+                rows="7"
+                placeholder="Paste the email text here..."></textarea>
+
+            <label for="links">
+                Links (one per line)
+            </label>
+
+            <textarea
+                id="links"
+                rows="3"
+                placeholder="https://example.com/login"></textarea>
+
+            <button id="analyse-button">
+                Analyse email
+            </button>
+
+        </div>
+
+        <p
+            id="status"
+            class="status">
+        </p>
+
+        <section
+            id="result"
+            class="result"
+            hidden>
+
+            <div class="result-heading">
+
+                <div>
+
+                    <span class="small-label">
+                        FINAL RISK SCORE
+                    </span>
+
+                    <p
+                        id="risk-score"
+                        class="risk-score">
+                        0
+                    </p>
+
+                </div>
+
+                <span
+                    id="classification"
+                    class="badge">
+                    LOW RISK
+                </span>
+
+            </div>
+
+            <div class="scores">
+
+                <p>
+                    Rule score:
+                    <strong id="rule-score">
+                        0
+                    </strong>
+                </p>
+
+                <p>
+                    ML score:
+                    <strong id="ml-score">
+                        0
+                    </strong>
+                </p>
+
+            </div>
+
+            <h2>Indicators</h2>
+
+            <ul id="indicators"></ul>
+
+        </section>
+
+    </main>
+
+    <script src="popup.js"></script>
+
+</body>
+
+</html>
